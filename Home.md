@@ -9,3 +9,20 @@
 <br/>
 
 Welcome to the Games wiki!
+<br/>
+<br/>
+
+
+## Introduction
+<br/>
+<br/>
+
+## Conclusion
+<br/>
+<br/>
+
+
+## References
+<br/>
+<br/>
+
